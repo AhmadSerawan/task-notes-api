@@ -8,5 +8,5 @@ REST API built with Spring Boot and PostgreSQL.
 - [x] Server running on port 8080 with Swagger UI enabled
 - [x] Common exception handling & API error response
 - [x] Categories CRUD
-- [ ] Tasks CRUD & filtering
-- [ ] Integration tests
+- [x] Tasks CRUD & filtering
+- [x] Integration tests
