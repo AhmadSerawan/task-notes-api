@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: task-notes-api
+  datasource:
+    url: jdbc:postgresql://localhost:5432/taskdb
+    username: postgres
+    password: postgres188724
